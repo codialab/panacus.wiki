@@ -14,7 +14,14 @@ In a `report.yaml` the graph section can look like:
     count_type: All
   - !Info
 ```
-where `graph` has the `GFA` file. `name` can be used to give this graph section a name in the report (otherwise a default will be generated). `subset` can contain a `bed` file specifying on what subset of the graph to work on, `exclude` specifies which parts of the graph are to be excluded. `grouping` can take either `Sample`, `Haplotype` or a path to a file containing the grouping (this file should contain two columns, one having all the paths and the other containing their corresponding groups). `nice` specifies that the graph behaves "nicely", meaning that the nodes have numerically increasing identifiers without any skipped numbers. This can dramatically speed up runs of `panacus`, however, if the graph is not "nice" according to this criterion `panacus` *will fail* at runtime. `analyses` is a list of all the analyses that should be done on the graph. For these see the sub-pages of this wiki.
+where
+- `graph` has the `GFA` file.
+- `name` can be used to give this graph section a name in the report (otherwise a default will be generated).
+- `subset` can contain a `bed` file specifying on what subset of the graph to work on .
+- `exclude` specifies which parts of the graph are to be excluded. 
+- `grouping` can take either `Sample`, `Haplotype` or a path to a file containing the grouping (this file should contain two columns, one having all the paths and the other containing their corresponding groups). `Sample` and `Haplotype` will try to group paths based on the [PanSN spec](https://github.com/pangenome/PanSN-spec).
+- `nice` specifies that the graph behaves "nicely", meaning that the nodes have numerically increasing identifiers without any skipped numbers. This can dramatically speed up runs of `panacus`, however, if the graph is not "nice" according to this criterion `panacus` *will fail* at runtime.
+- `analyses` is a list of all the analyses that should be done on the graph. For these see the sub-pages of this wiki.
 
 Only the `graph` attribute is required.
 
