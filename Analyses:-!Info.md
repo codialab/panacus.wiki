@@ -1,5 +1,5 @@
 # Info section
-The `!Info` analysis adds a section with general statistics on the graph to the report. If a `grouping` is specified in the corresponding `graph` section (see [YAML report file](../YAML-report-file)), it will also contain bar charts displaying the number of nodes and bps in each grouping.
+The `!Info` analysis adds a section with general statistics on the graph to the report. If a `grouping` is specified in the corresponding `graph` section (see [YAML report file](./YAML-report-file)), it will also contain bar charts displaying the number of nodes and bps in each grouping.
 
 In `report.yaml`:
 ```yaml
