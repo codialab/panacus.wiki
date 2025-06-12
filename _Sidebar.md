@@ -1,5 +1,11 @@
 - [Home](./Home)
 - [YAML report file](./YAML-report-file)
 - Analyses:
+    - [!Info](./Analyses:-!Info)
     - [!Hist](./Analyses:-!Hist)
     - [!Growth](./Analyses:-!Growth)
+    - [!OrderedGrowth](./Analyses:-!OrderedGrowth)
+    - [!CoverageLine](./Analyses:-!CoverageLine)
+    - [!NodeDistribution](./Analyses:-!NodeDistribution)
+    - [!Similarity](./Analyses:-!Similarity)
+    - [!Custom](./Analyses:-!Custom)
