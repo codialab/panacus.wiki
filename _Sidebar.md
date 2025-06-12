@@ -1,5 +1,6 @@
 - [Home](./Home)
 - [YAML report file](./YAML-report-file)
+- [panacus-visualize](./panacus-visualize)
 - Analyses:
     - [!Info](./Analyses:-!Info)
     - [!Hist](./Analyses:-!Hist)
