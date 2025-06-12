@@ -1,4 +1,4 @@
 - [Home](./Home)
 - [YAML report file](./YAML-report-file)
 - Analyses:
-    - [!Hist](./Analyses/!Hist)
+    - [!Hist](./Analyses:!Hist)
