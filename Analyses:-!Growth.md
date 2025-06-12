@@ -1,6 +1,9 @@
 # Growth section
 `!Growth` adds a section displaying the exact pangenome growth to the graph. Additionally, this section can show curves for the core and shell pangenome using `coverage` and `quorum`.
 
+The pangenome growth describes how many features (nodes, edges, ...) one would expect on average if the graph was built from
+1...n haplotypes.
+
 In `report.yaml`
 ```yaml
 - !Growth
