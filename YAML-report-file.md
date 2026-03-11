@@ -9,7 +9,7 @@ In a `report.yaml` the graph section can look like:
   name: "My first graph"
   subset: ../graphs/subset_for_my_graph.bed
   exclude: ../graphs/exclude_for_my_graph.bed
-  grouping: Haplotype
+  grouping: !Custom ../graphs/grouping_for_my_graph.tsv
   nice: true
   analyses:
   - !Hist
