@@ -1,0 +1,1 @@
+Used for analyzing a GFA file. This GFA file needs to be blunt, i.e. contain no overlaps. `P`-, `W`-lines and [sqz-ified files](https://github.com/codialab/sqz) are all supported. GFA files can be compressed using gzip.
