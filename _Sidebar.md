@@ -1,4 +1,5 @@
 - [Home](./Home)
+- [Commands](./Commands)
 - [YAML report file](./YAML-report-file)
   - [!Gfa section](./!Gfa-section)
   - [!Vcf section](./!Vcf-section)
