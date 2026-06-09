@@ -36,25 +36,37 @@ Only the `graph` attribute is required.
 ***
 
 
-Extended example of a YAML file:
+Full list of options in a YAML file:
 ```yaml
-- graph: ../graphs/my_graph_1.gfa
+- !Gfa
+  graph: ../graphs/my_graph_1.gfa
   grouping: Haplotype
   subset: ../graphs/my_graph_1.genes.bed
+  exclude: ../graphs/my_exclude.bed
+  reference: CHM13#0
+  nice: false
+  count_type: Bp
   analyses:
     - !Hist
-      count_type: Bp
     - !Growth
       coverage: 1,1,2
       quorum: 0,0.9,0
-    - !Info
-    - !CoverageLine
-      count_type: All
-      reference: "grch38"
     - !NodeDistribution
       radius: 20
+      threshold: 1000
+    - !Info
+    - !CoverageLine
+      reference: "GRCh38#0"
     - !Similarity
-      count_type: Bp
+      cluster_method: Centroid
+    - !RegionalVariation
+      window_size: 100000000
+    - !RegionalGrowth
+      window_size: 100000000
+    - !SectionGrowth
+      sections: ../graphs/my_sections.tsv
+      coverage: 1,1,2
+      quorum: 0,0.9,0
     - !Custom
       name: Csv
       file: ../tables/a_simple_table.csv
@@ -62,16 +74,14 @@ Extended example of a YAML file:
       name: Pdf
       file: ../reports/a_simple_report.pdf
 
-- graph: ../graphs/my_graph_2.gfa
-  grouping: Sample
-  nice: true
+- !Vcf:
+  file: ../variants/my_vcf.vcf
+  split_haplotypes: false
+  count_type: AltLength
   analyses:
-  - !Hist
-    count_type: Bp
-  - !Growth
-    coverage: 1,1,2
-    quorum: 0,0.9,0
-  - !Info
-  - !NodeDistribution
-    radius: 20
+    - !Hist
+    - !Growth
+      coverage: 1,1,2
+      quorum: 0,0.9,0
+    ... (supports all of the same analyses as !Gfa) 
 ```
