@@ -1,0 +1,1 @@
+panacus-visualize is deprecated and won't be updated anymore. To generate plots use the HTML report (supports exporting as png, svg and directly into Vega).
