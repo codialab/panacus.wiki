@@ -1,6 +1,6 @@
 - [Home](./Home)
 - [YAML report file](./YAML-report-file)
-  - [!Gfa section](./-!Gfa-section)
+  - [!Gfa section](./!Gfa-section)
 - [panacus-visualize](./panacus-visualize)
 - Analyses:
     - [!Info](./Analyses:-!Info)
