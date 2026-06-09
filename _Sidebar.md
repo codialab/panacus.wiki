@@ -1,8 +1,8 @@
 - [Home](./Home)
 - [YAML report file](./YAML-report-file)
   - [!Gfa section](./!Gfa-section)
-- [panacus-visualize](./panacus-visualize)
-- Analyses:
+  - [!Vcf section](./!Vcf-section)
+  - Analyses:
     - [!Info](./Analyses:-!Info)
     - [!Hist](./Analyses:-!Hist)
     - [!Growth](./Analyses:-!Growth)
@@ -11,3 +11,4 @@
     - [!NodeDistribution](./Analyses:-!NodeDistribution)
     - [!Similarity](./Analyses:-!Similarity)
     - [!Custom](./Analyses:-!Custom)
+- [panacus-visualize](./panacus-visualize)
