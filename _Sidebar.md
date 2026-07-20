@@ -10,7 +10,7 @@
     - [!OrderedGrowth](./Analyses:-!OrderedGrowth)
     - [!CoverageLine](./Analyses:-!CoverageLine)
     - [!NodeDistribution](./Analyses:-!NodeDistribution)
-    - [!RegionalGrowth](./Analyses:-!RegionalGrowth)
+    - [!RegionalGrowth](./!RegionalGrowth)
     - [!Similarity](./Analyses:-!Similarity)
     - [!Custom](./Analyses:-!Custom)
 - [panacus-visualize](./panacus-visualize)
