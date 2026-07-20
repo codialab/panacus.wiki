@@ -26,4 +26,4 @@ CHM13#0#chr7
 ```
 can be used to order the plots in the order of the chromosomes (instead of the order they appear inside the input file).
 
-<img width="1242" height="213" alt="image" src="https://github.com/user-attachments/assets/114792b3-b73c-4ea3-a9d8-afcc3e0caf92" />
+<img width="1242" alt="image" src="https://github.com/user-attachments/assets/114792b3-b73c-4ea3-a9d8-afcc3e0caf92" />
