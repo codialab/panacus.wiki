@@ -9,7 +9,7 @@ Optional parameters:
 - `count_type`: sets the "feature" that panacus uses. One of `Variants` (just number of variants, each variant counts as 1), `AltLength` (length of the alt allele of the variant is counted, if an alt allele is 50bps in length that variant counts for 50bps). Default is `AltLength`.
 
 ```yaml
-- !Vcf:
+- !Vcf
   file: ../variants/my_vcf.vcf
   split_haplotypes: false
   count_type: AltLength
