@@ -83,5 +83,14 @@ Full list of options in a YAML file:
     - !Growth
       coverage: 1,1,2
       quorum: 0,0.9,0
-    ... (supports all of the same analyses as !Gfa) 
+    ... (supports all of the same analyses as !Gfa)
+
+- !Hist
+  file: ../histograms/my_hist.tsv
+  count_type: Node
+  analyses:
+    - !Hist
+    - !Growth
+      coverage: 1,1,2
+      quorum: 0,0.9,0
 ```
