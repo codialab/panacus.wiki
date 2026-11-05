@@ -3,6 +3,7 @@
 - [YAML report file](./YAML-report-file)
   - [!Gfa section](./!Gfa-section)
   - [!Vcf section](./!Vcf-section)
+  - [!Hist section](./!Hist-section)
   - Analyses:
     - [!Info](./Analyses:-!Info)
     - [!Hist](./Analyses:-!Hist)
