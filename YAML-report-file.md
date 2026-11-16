@@ -93,4 +93,7 @@ Full list of options in a YAML file:
     - !Growth
       coverage: 1,1,2
       quorum: 0,0.9,0
+
+- !Config
+  output: Html
 ```
