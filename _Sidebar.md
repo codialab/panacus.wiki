@@ -4,6 +4,7 @@
   - [!Gfa section](./!Gfa-section)
   - [!Vcf section](./!Vcf-section)
   - [!Hist section](./!Hist-section)
+  - [!Config section](./!Config-section)
   - Analyses:
     - [!Info](./Analyses:-!Info)
     - [!Hist](./Analyses:-!Hist)
