@@ -74,7 +74,7 @@ Full list of options in a YAML file:
       name: Pdf
       file: ../reports/a_simple_report.pdf
 
-- !Vcf:
+- !Vcf
   file: ../variants/my_vcf.vcf
   split_haplotypes: false
   count_type: AltLength
